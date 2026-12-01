@@ -1,0 +1,55 @@
+{
+  "name": "mr-merge",
+  "version": "0.1.0",
+  "description": "Voir la CI et les checks d'une MR GitLab ou PR GitHub et la merger sans quitter Claude (clic droit sur le lien, ou /mr).",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "mergeMethod": {
+      "type": "string",
+      "title": "Méthode de merge par défaut",
+      "description": "merge, squash ou rebase (la première autorisée par le dépôt si celle-ci ne l'est pas).",
+      "options": [
+        "merge",
+        "squash",
+        "rebase"
+      ],
+      "default": "merge"
+    },
+    "deleteBranch": {
+      "type": "boolean",
+      "title": "Supprimer la branche après le merge",
+      "default": true,
+      "description": "Supprime la branche source une fois la MR ou la PR mergée."
+    },
+    "githubHosts": {
+      "type": "string",
+      "title": "Hôtes GitHub",
+      "description": "Liste séparée par des virgules (GitHub Enterprise compris).",
+      "default": "github.com"
+    },
+    "gitlabHosts": {
+      "type": "string",
+      "title": "Hôtes GitLab pour la liste « Mes MR »",
+      "description": "Liste séparée par des virgules. Vide : l'hôte par défaut de glab.",
+      "default": ""
+    },
+    "githubToken": {
+      "type": "string",
+      "title": "Token GitHub (optionnel)",
+      "description": "Seulement là où gh n'est pas connecté.",
+      "sensitive": true,
+      "default": ""
+    },
+    "gitlabToken": {
+      "type": "string",
+      "title": "Token GitLab (optionnel, scope api)",
+      "description": "Seulement là où glab n'est pas connecté, par exemple dans une session cloud.",
+      "sensitive": true,
+      "default": ""
+    }
+  },
+  "author": {
+    "name": "Yayaw"
+  },
+  "license": "UNLICENSED"
+}

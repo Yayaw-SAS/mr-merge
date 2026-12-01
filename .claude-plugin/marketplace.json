@@ -1,0 +1,5 @@
+{
+  "name": "yayaw-mods",
+  "owner": { "name": "Yayaw" },
+  "plugins": [{ "name": "mr-merge", "source": "./" }]
+}
